@@ -434,7 +434,7 @@ CI runs a check on every pull request, which fails on an error in the links:
   - a folder of `planned_features/` whose feature the roadmap does not list, or whose number is not
     the feature's position there;
   - a state or requirements that differ between the roadmap and the header of `1_specs.md`;
-  - a header whose requirements are not those whose status the merge changes;
+  - a header whose requirements are not those the feature works on (section 8.1);
 - **report:** a `7_traceability.md` that is not up to date.
 
 The trace tool, which writes the report and runs the check, will be developed in the repository of
@@ -451,13 +451,17 @@ is not written by hand.
 ### 8.1 `1_specs.md`
 
 - **Header:** the state, the milestone, the kind with the capabilities concerned, the requirements
-  whose status the feature changes, and the features it depends on. It is one paragraph that
-  starts with "State:", its parts separated by " · "; a part without a value holds "—":
+  the feature works on, and the features it depends on. It is one paragraph that starts with
+  "State:", its parts separated by " · "; a part without a value holds "—":
 
   ```
   State: Ready · Milestone: M2 · Kind: change (IMPORT) · Requirements: IMP-5, IMP-7 ·
   Depends on: `rest-api`
   ```
+
+  The feature works on a requirement if its merge changes the requirement's status, or closes or
+  changes one of its known gaps. A requirement with several known gaps may thus be Partial before
+  and after the merge and is still listed.
 - **Why:** the problem the feature solves, in a few lines.
 - **Specification changes:** tables `Change | ID | Specification | Satisfies`, grouped by topic.
   ADDED and MODIFIED items carry their full text, REMOVED items their ID.
