@@ -5,10 +5,10 @@ Every requirement of this repository, implemented or not.
 - **What a requirement is,** its priority and its status: `standard/process.md`, sections 3.1 and
   6.3. Its scope: `1_constitution.md`, section 6.
 - **Status:** every requirement is Open, since no feature is merged yet. That includes the group
-  STD: the text of the standard exists, but counts as a draft until the trace tool has checked
-  real documents against it, and `version-1-0` brings its specification items. The pull
-  request that completes a feature also sets the new status of its requirements, e.g. Done
-  (`standard/process.md`, sections 3.1 and 5).
+  STD: the text of the standard exists and is released in versions 0.x, but it is still being
+  tried out until the trace tool has checked real documents against it, and `version-1-0` brings
+  its specification items. The pull request that completes a feature also sets the new status of
+  its requirements, e.g. Done (`standard/process.md`, sections 3.1 and 5).
 - **IDs:** stable. Numbers missing from a group are retired and not reused.
 
 ## Requirement groups
