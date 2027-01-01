@@ -86,7 +86,7 @@ All documents are in `docs/specs/`.
 | -------- | ---- |
 | `1_constitution.md` | what the project is for, and the rules every change follows: purpose, goals, users, non-goals, design principles, architecture rules, the version of this standard and what the project adds to it, glossary |
 | `2_requirements.md` | every requirement, implemented or not: what stakeholders need and why, solution-neutral, with priority, scope and status |
-| `3_specs.md` | status quo: the specification of everything implemented, one chapter per capability |
+| `3_specs.md` | status quo: the specification of the implemented system, one chapter per capability |
 | `4_design.md` | status quo: what the code does not show about how the implemented system is built, e.g. its overall structure, the design decisions in force and the known limitations |
 | `5_test.md` | status quo: test approach and test cases, each Implemented or Missing |
 | `6_roadmap.md` | milestones and the order of the planned features; decision gates, and the settled decisions that no other document records |
@@ -250,7 +250,8 @@ A test case with several levels lists them, e.g. "unit, integration".
    IDs.
 5. **Implement:** one branch and one pull request per issue (section 9).
 6. **Complete:** the pull request that completes the feature also merges it into the global files
-   (section 5).
+   (section 5). Until then, the global files describe the system without the feature, and what is
+   already merged of it is described only by the feature's own files.
 
 ### 4.2 Milestones
 
@@ -419,7 +420,7 @@ CI runs a check on every pull request, which fails on an error in the links:
   - a value that section 6.3 does not permit, a scope that the constitution does not define, or a
     test level that neither section 3.2 nor the constitution defines;
   - a status that differs from what the links give: of a requirement (section 3.1), or of a test
-    case that tests carry out;
+    case in `5_test.md` that tests carry out, unless a feature in progress changes it;
 - **tests:** a test function that names no test case;
 - **planned features:**
   - a known gap that names no planned feature, or more than one;
@@ -530,5 +531,5 @@ correct the files of a Ready feature, in a commit of its own.
 | **Scope** | Of a requirement: roughly when it is to be met (section 1.2). Of a planned feature: what it contains. |
 | **Solution-neutral** | Stating what is needed without saying how it is met. |
 | **Spike** | A short, time-boxed experiment that answers a question a design depends on. Its code is not kept. |
-| **Status quo** | The behaviour and design implemented today, described in `3_specs.md`, `4_design.md` and `5_test.md`. |
+| **Status quo** | The behaviour and design implemented today, without the features still in progress (section 4.1, step 6), described in `3_specs.md`, `4_design.md` and `5_test.md`. |
 | **Trace tool** | The program that reads the documents and the tests, writes `7_traceability.md` and checks the links (section 7). |
