@@ -438,7 +438,8 @@ looks for IDs that are used again. The errors are:
 - **tests:** a test function that names no test case;
 - **planned features:**
   - a known gap that names no planned feature, or more than one;
-  - a known gap or known limitation that names a feature the roadmap does not list;
+  - a known gap or known limitation that names a feature the roadmap does not list, or one that is
+    Merged;
   - a folder of `planned_features/` whose feature the roadmap does not list, or whose number is not
     the feature's position there;
   - a Draft, Ready or In progress feature without a folder there;
