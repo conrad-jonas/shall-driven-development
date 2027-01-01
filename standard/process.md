@@ -94,7 +94,7 @@ All documents are in `docs/specs/`.
 | `planned_features/<nn>_<feature>/1_specs.md` | the specification changes of a planned feature |
 | `planned_features/<nn>_<feature>/2_design.md` | the design of that change: its decisions, its split into issues, and what an implementer would otherwise have to guess |
 | `planned_features/<nn>_<feature>/3_test.md` | its test case changes |
-| `archive/<nn>_<feature>/` | planned features after they were merged, with the same three files |
+| `archive/<nn>_<feature>/` | planned features after they were merged or dropped (section 6.2), with the same three files |
 
 A new project starts with `1_constitution.md`, `2_requirements.md` and `6_roadmap.md`. The first
 feature that is merged creates `3_specs.md`, `4_design.md` and `5_test.md`. `7_traceability.md` is
@@ -274,11 +274,12 @@ documentation describe the behaviour as it is.
 | Ready | reviewed; may be implemented |
 | In progress | issues exist and work has started |
 | Merged | in the global files, folder archived; the row gives the date, e.g. "Merged (2026-05-17)" |
+| Dropped | given up as a Draft or later; no longer in the roadmap (section 6.2) |
 
 - **A Planned feature** has a full row. Its requirements are those of the known gaps that name it
   and those assigned to it when it was planned. All of them count as assigned to the feature.
   Writing the feature may add or drop some.
-- **A written feature** (Draft or later) keeps its row with its position, milestone, name, state
+- **A written feature** (Draft to Merged) keeps its row with its position, milestone, name, state
   and requirements, the last as in the header of its `1_specs.md`. Kind, scope and dependencies
   are in its files, so its row holds "—" there.
 - **Kind** is "new" for a feature that introduces a capability, with the capability's code in
@@ -360,6 +361,10 @@ retired:
 - **A replaced settled decision:** the same, and every citation outside `archive/` then names the
   new decision.
 - **A dropped milestone:** the others keep their numbers, and a gap remains.
+- **A dropped planned feature:** its row is deleted. From the state Draft on, its folder also moves
+  to `archive/`, so that the numbers of its specification items and test cases stay known. The
+  header of its `1_specs.md` then says Dropped with the date, and its *Why* the reason. What is
+  already merged of it is removed from the code first.
 
 The introduction of `6_roadmap.md` states the same for its missing numbers.
 
@@ -372,11 +377,11 @@ The introduction of `6_roadmap.md` states the same for its missing numbers.
 | Requirement status | Open, Partial, Done |
 | Planned specification and test changes | ADDED, MODIFIED `<ID>`, REMOVED `<ID>` |
 | Test cases | Missing, Implemented |
-| Planned features | Planned, Draft, Ready, In progress, Merged |
+| Planned features | Planned, Draft, Ready, In progress, Merged, Dropped |
 | Decision gates | Open, Decided, Settled |
 
-A status cell holds the value alone, except for the date after Merged and Settled. What is missing
-from a Partial requirement is stated in the known gaps that cite it.
+A status holds the value alone, except for the date after Merged, Dropped and Settled. What is
+missing from a Partial requirement is stated in the known gaps that cite it.
 
 ## 7 Traceability
 
@@ -524,7 +529,7 @@ correct the files of a Ready feature, in a commit of its own.
 
 | Term | Meaning |
 | ---- | ------- |
-| **Archive** | `docs/specs/archive/`: planned features that were merged into the global files, kept for their reasoning. |
+| **Archive** | `docs/specs/archive/`: planned features that were merged into the global files, kept for their reasoning, and dropped ones, kept for their IDs as well. |
 | **Capability** | A coherent area of behaviour, e.g. importing data. It is a chapter of `3_specs.md` and `5_test.md`, and of `4_design.md` if its design needs one, and its code is the prefix of specification and test IDs. |
 | **Check, required check** | The result of a CI job on a pull request. A *required* check must pass before the pull request can be merged. |
 | **CI** | Continuous integration: checks that run automatically on every pull request. |
