@@ -321,7 +321,8 @@ Completing a planned feature merges its three files into the global ones:
 3. **`3_test.md` into `5_test.md`,** in the same way. The status becomes Implemented once the test
    case is carried out as its level says (section 3.2).
 4. **`2_requirements.md`:** the status of each requirement the feature changes.
-5. **Archive:** the folder moves to `archive/`, keeping its name.
+5. **Archive:** the state in the header of its `1_specs.md` becomes Merged with the date, and the
+   folder moves to `archive/`, keeping its name.
 6. **Roadmap:** in `6_roadmap.md`, the feature's state becomes Merged with the date, and its
    decision gates are Settled.
 7. **Trace:** `7_traceability.md` is regenerated, and the check of the trace tool passes (section
@@ -415,12 +416,17 @@ specification items have no design text, and a missing link would say nothing. A
 
 ### 7.3 Check
 
-CI runs a check on every pull request, which fails on an error in the links:
+CI runs a check on every pull request, which fails on an error in the links. It does not check
+`archive/` or the requirements in the roadmap row of a Merged feature: both stay as they were when
+the feature was merged or dropped, and may cite IDs that were retired later. In `archive/`, it only
+looks for IDs that are used again. The errors are:
 
 - **IDs:**
   - an ID that is defined twice, or cited but defined nowhere, except the ID a settled decision
     says it replaces (section 6.2);
   - a MODIFIED or REMOVED item whose ID does not exist;
+  - an ADDED item with a retired ID, i.e. one that an archived feature added or a merged one removed
+    (section 6.2);
 - **completeness:** a breach of section 3.3;
 - **values:**
   - a value that section 6.3 does not permit, a scope that the constitution does not define, or a
@@ -433,6 +439,7 @@ CI runs a check on every pull request, which fails on an error in the links:
   - a known gap or known limitation that names a feature the roadmap does not list;
   - a folder of `planned_features/` whose feature the roadmap does not list, or whose number is not
     the feature's position there;
+  - a Draft, Ready or In progress feature without a folder there;
   - a state or requirements that differ between the roadmap and the header of `1_specs.md`;
   - a header whose requirements are not those the feature works on (section 8.1);
 - **report:** a `7_traceability.md` that is not up to date.
