@@ -365,7 +365,9 @@ retired:
 - **A dropped planned feature:** its row is deleted. From the state Draft on, its folder also moves
   to `archive/`, so that the numbers of its specification items and test cases stay known. The
   header of its `1_specs.md` then says Dropped with the date, and its *Why* the reason. What is
-  already merged of it is removed from the code first.
+  already merged of it is removed from the code first. The requirements and known gaps assigned to
+  it go to another feature, or the requirements are changed or withdrawn. Every other reference to
+  it or its IDs outside `archive/` is changed too, e.g. in a known limitation or a decision gate.
 
 The introduction of `6_roadmap.md` states the same for its missing numbers.
 
