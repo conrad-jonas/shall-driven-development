@@ -6,7 +6,8 @@ all, some or none. Its constitution says so (`process.md`, section 1.1) and adds
 rules. The rules a project adopts are as binding for it as [process.md](process.md).
 
 **The numbers of the rules are stable,** so that a project can name single rules, e.g. "rules 1 to
-4". A new rule gets the next free number, and the number of a removed one is not reused.
+4". A new rule gets the next free number. A removed one leaves an entry "removed" in the list, so
+that its number is not reused and the rules after it keep theirs.
 
 **Code older than the adoption of a rule** may still break it. Each such place is a known
 limitation in `4_design.md` ([process.md](process.md), section 3.1), which names the planned
