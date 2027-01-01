@@ -54,7 +54,7 @@ The planned features add the folders of the trace tool, the workflows and the te
 
 ## 5 Optional rules and definition of done
 
-This repository adopts the optional rules of the standard (`standard/optional-rules.md`).
+This repository adopts all optional rules of the standard (`standard/optional-rules.md`).
 
 **Definition of done** for every change:
 

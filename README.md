@@ -30,6 +30,9 @@ A project names the version in its constitution, `docs/specs/1_constitution.md`:
 
 > This project follows Shall-Driven Development 0.1.0, including its optional rules.
 
+Each project decides which of the [optional rules](standard/optional-rules.md) it adopts: all, some
+or none.
+
 It then keeps the documents of [section 2](standard/process.md#2-documents) and states what it
 adds to the standard ([section 1.2](standard/process.md#12-what-a-project-adds)).
 

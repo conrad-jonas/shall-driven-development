@@ -1,13 +1,16 @@
 # Shall-Driven Development: optional rules
 
 The optional second part of the standard: rules for code and its tests that do not depend on the
-programming language or the subject of a project. No project has to adopt them, but for one that
-does, they are as binding as [process.md](process.md). A project adopts them together, not one by
-one, by saying so in its constitution (`process.md`, section 1.1), and adds its own rules there.
+programming language or the subject of a project. Each project decides which of them it adopts:
+all, some or none. Its constitution says so (`process.md`, section 1.1) and adds the project's own
+rules. The rules a project adopts are as binding for it as [process.md](process.md).
 
-**Code older than the adoption** may still break a rule. Each such place is a known limitation in
-`4_design.md` ([process.md](process.md), section 3.1), which names the planned feature that removes
-it. New and changed code follows the rules from the adoption on.
+**The numbers of the rules are stable,** so that a project can name single rules, e.g. "rules 1 to
+4". A new rule gets the next free number, and the number of a removed one is not reused.
+
+**Code older than the adoption of a rule** may still break it. Each such place is a known
+limitation in `4_design.md` ([process.md](process.md), section 3.1), which names the planned
+feature that removes it. New and changed code follows the rule from its adoption on.
 
 ---
 

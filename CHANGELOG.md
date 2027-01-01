@@ -10,7 +10,8 @@ First version, text only.
 
 - [standard/process.md](standard/process.md): documents, IDs, statuses, workflow, traceability and
   git workflow.
-- [standard/optional-rules.md](standard/optional-rules.md): five testing rules.
+- [standard/optional-rules.md](standard/optional-rules.md): five testing rules. Each
+  project decides which of them it adopts.
 - Not included: the trace tool, the CI workflow that runs it, and the project template
   ([docs/specs/6_roadmap.md](docs/specs/6_roadmap.md)). A project that follows this version checks
   the links between its documents by hand, in the review of each pull request.
