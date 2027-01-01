@@ -4,7 +4,7 @@ What changed in each version of the standard, its tools and its template, and wh
 follows the standard has to do when it moves to that version. The meaning of the version numbers:
 [standard/process.md](standard/process.md), section 1.3.
 
-## 0.1.0 (2027-01-01)
+## 0.1.0 (2027-01-02)
 
 First version, text only.
 
