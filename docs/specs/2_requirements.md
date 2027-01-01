@@ -57,7 +57,7 @@ Every requirement of this repository, implemented or not.
 
 | ID | Requirement | Rationale | Prio | Scope | Status |
 | -- | ----------- | --------- | ---- | ----- | ------ |
-| REL-1 | The text of the standard, the tools, the CI workflows and the template shall be released together under one version. | A project names one version and gets parts that fit each other. | Must | MVP | Open |
+| REL-1 | Each release shall contain, under one version, every part that exists by then: the text of the standard, the tools, the CI workflows and the template. | A project names one version and gets parts that fit each other. | Must | MVP | Open |
 | REL-2 | The version number shall tell whether a project that meets the previous version may have to change something. | The effort of an update must be visible before it is started. | Must | MVP | Open |
 | REL-3 | Each release shall state what changed and what a following project has to do. | Moving to a newer version is a reviewed change, and the review needs the reasons. | Must | MVP | Open |
 | REL-4 | A released version shall never change. | A project relies on the text and the check it has reviewed. | Must | MVP | Open |

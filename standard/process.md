@@ -59,8 +59,9 @@ than this standard names.
 ### 1.3 Versions
 
 The text of the standard, its tools, its CI workflows and its project template are released
-together, under one version MAJOR.MINOR.PATCH. Versions before 1.0.0 may lack some of these parts;
-`CHANGELOG.md` says which. The version tells a project what a newer release asks of it:
+together, under one version MAJOR.MINOR.PATCH. A part that is still to be developed is missing until
+a later version adds it; `CHANGELOG.md` says which parts a version lacks. The version tells a
+project what a newer release asks of it:
 
 | Part | Raised when | Example |
 | ---- | ----------- | ------- |
