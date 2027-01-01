@@ -1,0 +1,11 @@
+# IDEs and operating systems
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Coding agents: personal instructions and settings stay local (`standard/process.md`, section 9)
+CLAUDE.local.md
+.claude/*
+!.claude/rules/
