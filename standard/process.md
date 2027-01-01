@@ -262,8 +262,8 @@ re-scoped, reordered or dropped. A feature whose design depends on a spike or a 
 another feature in its milestone is written once that outcome is known.
 
 **Exit criterion.** A milestone is finished when all its features are Merged, the required checks
-pass on `main`, the check of the trace tool among them, and the README and the user documentation
-describe the behaviour as it is.
+pass on `main`, the check of the trace tool (section 7.3) among them, and the README and the user
+documentation describe the behaviour as it is.
 
 ### 4.3 Planned features in the roadmap
 
@@ -323,7 +323,8 @@ Completing a planned feature merges its three files into the global ones:
 5. **Archive:** the folder moves to `archive/`, keeping its name.
 6. **Roadmap:** in `6_roadmap.md`, the feature's state becomes Merged with the date, and its
    decision gates are Settled.
-7. **Trace:** `7_traceability.md` is regenerated, and the check of the trace tool passes.
+7. **Trace:** `7_traceability.md` is regenerated, and the check of the trace tool passes (section
+   7.3).
 
 ## 6 IDs and status values
 
@@ -433,7 +434,9 @@ CI runs a check on every pull request, which fails on an error in the links:
 
 The trace tool, which writes the report and runs the check, will be developed in the repository of
 this standard. Until a release contains it, a project has no `7_traceability.md`, and the links are
-checked by hand in the review of each pull request.
+checked by hand in the review of each pull request. That review then takes the place of the report
+and the check wherever this standard asks for them, as in the exit criterion of a milestone (section
+4.2) and in the merge checklist (section 5, step 7).
 
 ## 8 Files of a planned feature
 
