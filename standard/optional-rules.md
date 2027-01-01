@@ -31,6 +31,9 @@ it. New and changed code follows the rules from the adoption on.
    It does not assert that a read happened; reads are only given their answers.
    - **Example:** a test of an import checks which records were written. It supplies the answer of
      the external service, but does not check how often or in which order the service was asked.
+   - **Exception:** if the specification itself sets how often something is read, that number is an
+     outcome and is checked, e.g. that a failed request is sent at most three times, or that a
+     service that charges per request is asked only once.
 5. **Tests use a unit only through its public interface.** No test reads or sets a private field,
    calls a private function, or replaces a private name or a collaborator the unit created itself:
    no reflection or other means of bypassing the language's access rules, no mocking of
