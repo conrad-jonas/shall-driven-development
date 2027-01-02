@@ -5,10 +5,10 @@ Every requirement of this repository, implemented or not.
 - **What a requirement is,** its priority and its status: `standard/process.md`, sections 3.1 and
   6.3. Its scope: `1_constitution.md`, section 6.
 - **Status:** every requirement is Open, since no feature is merged yet. That includes the group
-  STD: the text of the standard exists, but counts as a draft until the trace tool has checked
-  real documents against it, and `version-1-0` brings its specification items. The pull
-  request that completes a feature also sets the new status of its requirements, e.g. Done
-  (`standard/process.md`, sections 3.1 and 5).
+  STD: the text of the standard exists and is released in versions 0.x, but it is still being
+  tried out until the trace tool has checked real documents against it, and `version-1-0` brings
+  its specification items. The pull request that completes a feature also sets the new status of
+  its requirements, e.g. Done (`standard/process.md`, sections 3.1 and 5).
 - **IDs:** stable. Numbers missing from a group are retired and not reused.
 
 ## Requirement groups
@@ -33,7 +33,7 @@ Every requirement of this repository, implemented or not.
 | STD-3 | The standard shall define the form of every ID, the permitted status values, and what happens to an ID whose subject is withdrawn or replaced. | IDs are cited in documents, tests, commits and issues, so they must stay unambiguous. | Must | MVP | Open |
 | STD-4 | The standard shall define how changes are made with git and GitHub: branches, commits, pull requests, issues and reviews. | The history and the reviews are part of a project's documentation. | Must | MVP | Open |
 | STD-5 | A project shall be able to define its own requirement topics, requirement scopes, capabilities, test levels, columns and rules without a change to the standard. | Projects differ in subject and technology. | Must | MVP | Open |
-| STD-6 | The standard shall offer rules for code and tests as a part that a project can leave out. | The process also suits projects whose code follows other rules. | Must | MVP | Open |
+| STD-6 | The standard shall offer rules for code and tests, of which each project can adopt all, some or none. | The process also suits projects whose code follows other rules. | Must | MVP | Open |
 | STD-7 | The standard shall hold nothing that is specific to one of the projects that follow it. | It speaks for none of them, and each can follow all of it. | Must | MVP | Open |
 
 ## 2 Traceability (TRC)

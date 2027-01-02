@@ -15,8 +15,8 @@ system *shall* do, and each can be followed to its specification and its tests, 
 
 | Part | State |
 | ---- | ----- |
-| [Process](standard/process.md): documents, IDs, statuses, workflow, traceability, git workflow | draft of 0.1.0 |
-| [Optional rules](standard/optional-rules.md): testing rules | draft of 0.1.0 |
+| [Process](standard/process.md): documents, IDs, statuses, workflow, traceability, git workflow | since 0.1.0 |
+| [Optional rules](standard/optional-rules.md): testing rules | since 0.1.0 |
 | Trace tool: checks the links between requirements, specification and tests, and reports the gaps | planned |
 | CI workflow that runs the trace tool in a project | planned |
 | Project template: creates a project that follows the standard, and keeps it current | planned |
@@ -30,8 +30,14 @@ A project names the version in its constitution, `docs/specs/1_constitution.md`:
 
 > This project follows Shall-Driven Development 0.1.0, including its optional rules.
 
+Each project decides which of the [optional rules](standard/optional-rules.md) it adopts: all, some
+or none.
+
 It then keeps the documents of [section 2](standard/process.md#2-documents) and states what it
 adds to the standard ([section 1.2](standard/process.md#12-what-a-project-adds)).
+
+The [releases](https://github.com/conrad-jonas/shall-driven-development/releases) hold the exact
+text of each version. The files on `main` can already contain changes for the next one.
 
 This repository follows its own standard: its [specification](docs/specs/1_constitution.md) is an
 example of the documents.

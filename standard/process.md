@@ -5,8 +5,8 @@ and documented: which documents it keeps, how they refer to each other, and whic
 change passes through. The name comes from the word its requirements are written with: "The
 system *shall* …".
 
-The standard has two parts. This one applies to every project that follows the standard. The
-second, [optional-rules.md](optional-rules.md), applies only to projects that adopt it. Every
+The standard has two parts. This one applies to every project that follows the standard. Of the
+second, [optional-rules.md](optional-rules.md), only the rules apply that a project adopts. Every
 optional file of the standard has a name that starts with `optional-`.
 
 ---
@@ -16,9 +16,12 @@ optional file of the standard has a name that starts with `optional-`.
 ### 1.1 Naming the version
 
 A project follows one exact version of the standard. Its `1_constitution.md` names that version
-and says whether the project adopts the optional rules, e.g.:
+and says which of the optional rules the project adopts: all, some or none. A project that adopts
+all of them writes, for example:
 
 > This project follows Shall-Driven Development 1.2.0, including its optional rules.
+
+One that adopts only some names them instead, e.g. "including its optional rules 1 to 4".
 
 The project's documents then stand alone together with that version: they do not repeat the
 standard's rules, and they refer to its sections by file and number, e.g. "`process.md`, section
@@ -36,7 +39,7 @@ limited as for every feature (section 5, step 2).
 
 The constitution states what the project adds to the standard:
 
-- **Rules for code and tests:** whether it adopts the optional rules of the standard, and its own
+- **Rules for code and tests:** which of the optional rules of the standard it adopts, and its own
   rules.
 - **Its own test levels** (section 3.2), if any.
 - **The values of the column *Scope*** of its requirements (section 6.3). The scope says roughly
@@ -68,6 +71,10 @@ project what a newer release asks of it:
 | MAJOR | a project that meets the old version can fail a rule or a check of the new one | a status is renamed |
 | MINOR | something is added or becomes less strict, and projects can ignore it | a new optional section |
 | PATCH | a correction changes no rule | a clearer sentence |
+
+A new optional rule raises MINOR, since a project can leave it out, even one that has adopted all
+optional rules so far. An optional rule that becomes stricter raises MAJOR, since it binds every
+project that has adopted it.
 
 While the major version is 0, the rules are still being tried out, and a minor version may change
 them too.
